@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vastgoeddata": {
+      "type": "http",
+      "url": "https://vastgoed.dimaventures.nl/mcp"
+    }
+  }
+}

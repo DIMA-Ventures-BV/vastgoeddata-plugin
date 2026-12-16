@@ -1,0 +1,23 @@
+{
+  "name": "vastgoeddata",
+  "displayName": "Vastgoeddata",
+  "description": "Live data over Nederlandse panden (Kadaster, WOZ, BAG, energielabels, omgevingsplan, vergunningen, aanbod) met skills die uitleggen hoe je de antwoorden goed leest.",
+  "version": "1.0.0",
+  "author": {
+    "name": "DIMA Ventures B.V.",
+    "email": "support@dimaventures.nl",
+    "url": "https://vastgoed.dimaventures.nl"
+  },
+  "homepage": "https://vastgoed.dimaventures.nl",
+  "repository": "https://github.com/DIMA-Ventures-BV/vastgoeddata-plugin",
+  "license": "MIT",
+  "keywords": [
+    "vastgoed",
+    "real-estate",
+    "netherlands",
+    "kadaster",
+    "woz",
+    "funda"
+  ],
+  "privacyPolicyUrl": "https://vastgoed.dimaventures.nl/privacy"
+}
