@@ -28,6 +28,10 @@ De skills zijn alleen tekst; ze draaien geen code. De connector stuurt je vragen
 (`vastgoed.dimaventures.nl`), die de openbare bronnen raadpleegt en het antwoord teruggeeft. Wat we bewaren en
 waarom staat in ons [privacybeleid](https://vastgoed.dimaventures.nl/privacy).
 
+Zeg je dat een antwoord niet klopt, dan vraagt Claude eerst of het dat aan ons team mag doorgeven. Bij ja
+sturen we alleen een korte beschrijving van de fout, nooit het gesprek. Voorkeuren en eigen cijfers bewaren we
+alleen als je daarom vraagt of ja zegt.
+
 ## Contact
 
 support@dimaventures.nl
