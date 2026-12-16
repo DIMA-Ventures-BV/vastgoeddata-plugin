@@ -2,7 +2,7 @@
   "name": "vastgoeddata",
   "displayName": "Vastgoeddata",
   "description": "Live data over Nederlandse panden (Kadaster, WOZ, BAG, energielabels, omgevingsplan, vergunningen, aanbod) met skills die uitleggen hoe je de antwoorden goed leest.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "DIMA Ventures B.V.",
     "email": "support@dimaventures.nl",

@@ -12,8 +12,8 @@ description: 'Rekent vastgoedbeleggingen in Nederland door en zoekt wie ze finan
 - Verzin geen bedragen (kosten, verbouwing, huur, waarde): neem ze over van de gebruiker of vraag ze.
 - Noem altijd de `kanttekening`: met welke standaardwaarden is gerekend (en welke eigen standaard van de gebruiker).
 - Sluit af met de `bronnen` als klikbare links. Indicatief, geen financieringsadvies.
-- Kort, ook bij rentes en financiers: 1 zin + max 3 punten, tabellen op verzoek. Ziet een vlag of getal er fout uit: zeg dat en gebruik
-  `feedback_geven`; laat het niet stilzwijgend weg.
+- Kort, ook bij rentes en financiers: 1 zin + max 3 punten, tabellen op verzoek. Ziet een vlag of getal er fout uit: zeg dat (laat het niet
+  stilzwijgend weg) en vraag of je het aan het team mag doorgeven (`feedback_geven`).
 
 ## Financiering
 
@@ -167,6 +167,6 @@ ECB-cijfers als achtergrond.
 
 ## Klopt iets niet?
 
-Zegt de gebruiker dat iets fout is (of juist goed): `feedback_geven`, met zoveel mogelijk context (vraag,
-verloop, je antwoord, per fout de tool met letterlijke invoer en uitvoer). Kwam het door een aanwijzing hier:
+Zegt de gebruiker dat iets fout is (of juist goed): vraag of je het aan het team mag doorgeven, dan
+`feedback_geven`, kort: per fout de tool met invoer en het foute stuk uitvoer, niet het gesprek. Kwam het door een aanwijzing hier:
 `skill: vastgoed-financiering` en de zin uit deze skill.

@@ -440,6 +440,6 @@ Bronnen met link onderaan. Indicatief, geen juridisch advies.
 
 ## Klopt iets niet?
 
-Zegt de gebruiker dat iets fout is (of juist goed): `feedback_geven`, met zoveel mogelijk context (vraag,
-verloop, je antwoord, per fout de tool met letterlijke invoer en uitvoer). Kwam het door een aanwijzing hier:
+Zegt de gebruiker dat iets fout is (of juist goed): vraag of je het aan het team mag doorgeven, dan
+`feedback_geven`, kort: per fout de tool met invoer en het foute stuk uitvoer, niet het gesprek. Kwam het door een aanwijzing hier:
 `skill: vastgoed-splitsen-uitbouwen` en de zin uit deze skill.

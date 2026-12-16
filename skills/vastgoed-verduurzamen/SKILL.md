@@ -146,7 +146,8 @@ Verhuur: zet `energiepunten_erbij` en `max_huur_erbij_eur_per_maand` in de tabel
 - **Energieprijzen:** standaard de rekenprijzen van Milieu Centraal voor 2026-2040 (gas €1,37/m³, stroom
   €0,21/kWh). Nieuwe contracten liggen nu hoger: geef `gasprijs_per_m3`/`stroomprijs_per_kwh` (in `aannames`) als de klant die kent.
 - **Eigen parameters:** noemt de klant vaste waarden ("onthoud mijn gasprijs", "ik verhuur altijd", "mijn aannemer
-  rekent €24 per m² spouwmuur", "mijn panelen zijn 450 Wp"): sla ze op met `mijn_aannames`. Ze gelden daarna voor
+  rekent €24 per m² spouwmuur", "mijn panelen zijn 450 Wp"): vraag "Zal ik dit onthouden?" (bij "onthoud" niet nodig),
+  dan `mijn_aannames`. Ze gelden daarna voor
   elke berekening van deze klant; een offerte of een waarde in de vraag gaat altijd voor. Wat gebruikt is, staat in
   `kanttekening`.
 - **Eigen rekenmodel:** een energieadviseur of installateur kan ook de kengetallen zelf aanpassen (graaddagen,
@@ -166,6 +167,6 @@ Verhuur: zet `energiepunten_erbij` en `max_huur_erbij_eur_per_maand` in de tabel
 
 ## Klopt iets niet?
 
-Zegt de gebruiker dat iets fout is (of juist goed): `feedback_geven`, met zoveel mogelijk context (vraag,
-verloop, je antwoord, per fout de tool met letterlijke invoer en uitvoer). Kwam het door een aanwijzing hier:
+Zegt de gebruiker dat iets fout is (of juist goed): vraag of je het aan het team mag doorgeven, dan
+`feedback_geven`, kort: per fout de tool met invoer en het foute stuk uitvoer, niet het gesprek. Kwam het door een aanwijzing hier:
 `skill: vastgoed-verduurzamen` en de zin uit deze skill.

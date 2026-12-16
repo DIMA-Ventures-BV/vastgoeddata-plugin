@@ -23,10 +23,11 @@ gebruiker of uit een tool.
   en de bron als link (uit `bronnen` van het antwoord). Geen lappen tekst.
 - **Getallen:** € met punt als duizendtal, zonder spatie (€412.500; verlies -€24.400), % met komma (5,4%). Varianten naast elkaar in één tabel.
 - **Eigen info gaat voor openbare data.** Vertelt de gebruiker iets (gesprek met de gemeente, prijs van zijn bouwer,
-  info van de verkoper of makelaar): sla het direct op met `dossier_blok`, titel "Eigen info: <onderwerp>" (bv.
+  info van de verkoper of makelaar): houd je het dossier bij (zie hieronder), sla het op met `dossier_blok`, titel "Eigen info: <onderwerp>" (bv.
   "Eigen info: vergunning", "Eigen info: bouwer", "Eigen info: verkoper"). Zelfde titel = bijwerken. Zeg in de stap
   waar je eigen info gebruikt ("volgens jouw gesprek met de gemeente") en waar die afwijkt van de openbare data.
-- **Dossier = geheugen.** Bestaat het dossier nog niet: eerst `dossier_opslaan` met het adres. Begin elke stap met
+- **Dossier = geheugen.** Vraag bij de start of je de stappen in het dossier mag bijhouden; alleen dan het volgende.
+  Bestaat het dossier nog niet: eerst `dossier_opslaan` met het adres. Begin elke stap met
   `dossiers_bekijken` (adres): de eigen blokken komen terug met hun inhoud; gebruik ze. Sla na elke stap het
   resultaat op met `dossier_blok`, titel "Stap N: <naam>" (stap 6: "Stap 6: Financiering"), als korte lijst: kernzin,
   de punten, open vragen. Getallen van de som horen in `dossier_rekensom`, niet in een blok.
@@ -177,6 +178,6 @@ herfinancieren). Max 3 risico's,
 
 ## Klopt iets niet?
 
-Zegt de gebruiker dat iets fout is (of juist goed): `feedback_geven`, met zoveel mogelijk context (vraag, verloop,
-je antwoord, per fout de tool met letterlijke invoer en uitvoer). Kwam het door een aanwijzing hier:
+Zegt de gebruiker dat iets fout is (of juist goed): vraag of je het aan het team mag doorgeven, dan
+`feedback_geven`, kort: per fout de tool met invoer en het foute stuk uitvoer, niet het gesprek. Kwam het door een aanwijzing hier:
 `skill: vastgoed-projectflow` en de zin uit deze skill.
