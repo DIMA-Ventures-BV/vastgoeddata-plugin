@@ -20,5 +20,7 @@
     "funda"
   ],
   "privacyPolicyUrl": "https://vastgoed.dimaventures.nl/privacy",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "supportUrl": "mailto:support@dimaventures.nl",
+  "documentationUrl": "https://github.com/DIMA-Ventures-BV/vastgoeddata-plugin#readme"
 }
