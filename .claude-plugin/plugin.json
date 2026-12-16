@@ -19,5 +19,6 @@
     "woz",
     "funda"
   ],
-  "privacyPolicyUrl": "https://vastgoed.dimaventures.nl/privacy"
+  "privacyPolicyUrl": "https://vastgoed.dimaventures.nl/privacy",
+  "icon": ".claude-plugin/icon.png"
 }
